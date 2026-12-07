@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Attacker/Attacker.csproj" Id="cb35d585-995a-499e-ac99-82b85a1df036" />
+  <Project Path="GenericAPI/GenericAPI.csproj" />
+</Solution>

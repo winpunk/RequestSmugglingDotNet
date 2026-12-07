@@ -1,0 +1,14 @@
+C:\Projects\GenericAPI\Attacker\bin\Debug\net10.0\Attacker.exe
+C:\Projects\GenericAPI\Attacker\bin\Debug\net10.0\Attacker.deps.json
+C:\Projects\GenericAPI\Attacker\bin\Debug\net10.0\Attacker.runtimeconfig.json
+C:\Projects\GenericAPI\Attacker\bin\Debug\net10.0\Attacker.dll
+C:\Projects\GenericAPI\Attacker\bin\Debug\net10.0\Attacker.pdb
+C:\Projects\GenericAPI\Attacker\obj\Debug\net10.0\Attacker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\GenericAPI\Attacker\obj\Debug\net10.0\Attacker.AssemblyInfoInputs.cache
+C:\Projects\GenericAPI\Attacker\obj\Debug\net10.0\Attacker.AssemblyInfo.cs
+C:\Projects\GenericAPI\Attacker\obj\Debug\net10.0\Attacker.csproj.CoreCompileInputs.cache
+C:\Projects\GenericAPI\Attacker\obj\Debug\net10.0\Attacker.dll
+C:\Projects\GenericAPI\Attacker\obj\Debug\net10.0\refint\Attacker.dll
+C:\Projects\GenericAPI\Attacker\obj\Debug\net10.0\Attacker.pdb
+C:\Projects\GenericAPI\Attacker\obj\Debug\net10.0\Attacker.genruntimeconfig.cache
+C:\Projects\GenericAPI\Attacker\obj\Debug\net10.0\ref\Attacker.dll

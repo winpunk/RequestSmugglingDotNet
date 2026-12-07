@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "DEMO",
+    "Projects": [
+      {
+        "Path": "GenericAPI\\GenericAPI.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "Attacker\\Attacker.csproj",
+        "Action": "Start",
+        "DebugTarget": "Attacker"
+      }
+    ]
+  }
+]

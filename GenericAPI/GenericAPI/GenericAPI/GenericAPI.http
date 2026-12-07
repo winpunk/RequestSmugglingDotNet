@@ -1,0 +1,6 @@
+@GenericAPI_HostAddress = http://localhost:5269
+
+GET {{GenericAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

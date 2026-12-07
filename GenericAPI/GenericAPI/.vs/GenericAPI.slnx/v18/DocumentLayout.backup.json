@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\GenericAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB35D585-995A-499E-AC99-82B85A1DF036}|Attacker\\Attacker.csproj|c:\\projects\\genericapi\\attacker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB35D585-995A-499E-AC99-82B85A1DF036}|Attacker\\Attacker.csproj|solutionrelative:attacker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|c:\\projects\\genericapi\\genericapi\\genericapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|solutionrelative:genericapi\\genericapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|c:\\projects\\genericapi\\genericapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|solutionrelative:genericapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\s6495c\\AppData\\Local\\Temp\\.vsdbgsrc\\0d9a2f3304259ac7f635bb99fe9b3f66535ff90378f9f26244f2638bd8c55451\\LowLevelLifoSemaphore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|c:\\projects\\genericapi\\genericapi\\middleware\\authorizationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|solutionrelative:genericapi\\middleware\\authorizationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|c:\\projects\\genericapi\\genericapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|solutionrelative:genericapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|c:\\projects\\genericapi\\genericapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|solutionrelative:genericapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|c:\\projects\\genericapi\\genericapi\\genericapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|solutionrelative:genericapi\\genericapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|c:\\projects\\genericapi\\genericapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C7A721AA-BFA4-E6EC-9D73-B4D420EC9A20}|GenericAPI\\GenericAPI.csproj|solutionrelative:genericapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\GenericAPI\\Attacker\\Program.cs",
+              "RelativeDocumentMoniker": "Attacker\\Program.cs",
+              "ToolTip": "C:\\Projects\\GenericAPI\\Attacker\\Program.cs",
+              "RelativeToolTip": "Attacker\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T08:45:04.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GenericAPI",
+              "DocumentMoniker": "C:\\Projects\\GenericAPI\\GenericAPI\\GenericAPI.csproj",
+              "RelativeDocumentMoniker": "GenericAPI\\GenericAPI.csproj",
+              "ToolTip": "C:\\Projects\\GenericAPI\\GenericAPI\\GenericAPI.csproj",
+              "RelativeToolTip": "GenericAPI\\GenericAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T08:08:40.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Projects\\GenericAPI\\GenericAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "GenericAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Projects\\GenericAPI\\GenericAPI\\appsettings.Development.json",
+              "RelativeToolTip": "GenericAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T07:33:53.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Projects\\GenericAPI\\GenericAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "GenericAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Projects\\GenericAPI\\GenericAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "GenericAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T07:08:49.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LowLevelLifoSemaphore.cs",
+              "DocumentMoniker": "C:\\Users\\s6495c\\AppData\\Local\\Temp\\.vsdbgsrc\\0d9a2f3304259ac7f635bb99fe9b3f66535ff90378f9f26244f2638bd8c55451\\LowLevelLifoSemaphore.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\s6495c\\AppData\\Local\\Temp\\.vsdbgsrc\\0d9a2f3304259ac7f635bb99fe9b3f66535ff90378f9f26244f2638bd8c55451\\LowLevelLifoSemaphore.cs",
+              "ToolTip": "C:\\Users\\s6495c\\AppData\\Local\\Temp\\.vsdbgsrc\\0d9a2f3304259ac7f635bb99fe9b3f66535ff90378f9f26244f2638bd8c55451\\LowLevelLifoSemaphore.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\Users\\s6495c\\AppData\\Local\\Temp\\.vsdbgsrc\\0d9a2f3304259ac7f635bb99fe9b3f66535ff90378f9f26244f2638bd8c55451\\LowLevelLifoSemaphore.cs [Read Only]",
+              "ViewState": "AgIAANcAAAAAAAAAAAAqwAQBAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T09:18:55.903Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenericAPI.csproj",
+              "DocumentMoniker": "C:\\Projects\\GenericAPI\\GenericAPI\\GenericAPI.csproj",
+              "RelativeDocumentMoniker": "GenericAPI\\GenericAPI.csproj",
+              "ToolTip": "C:\\Projects\\GenericAPI\\GenericAPI\\GenericAPI.csproj",
+              "RelativeToolTip": "GenericAPI\\GenericAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T07:23:34.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\GenericAPI\\GenericAPI\\Program.cs",
+              "RelativeDocumentMoniker": "GenericAPI\\Program.cs",
+              "ToolTip": "C:\\Projects\\GenericAPI\\GenericAPI\\Program.cs",
+              "RelativeToolTip": "GenericAPI\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T07:12:33.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Projects\\GenericAPI\\GenericAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GenericAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Projects\\GenericAPI\\GenericAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GenericAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T07:13:46.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthorizationMiddleware.cs",
+              "DocumentMoniker": "C:\\Projects\\GenericAPI\\GenericAPI\\Middleware\\AuthorizationMiddleware.cs",
+              "RelativeDocumentMoniker": "GenericAPI\\Middleware\\AuthorizationMiddleware.cs",
+              "ToolTip": "C:\\Projects\\GenericAPI\\GenericAPI\\Middleware\\AuthorizationMiddleware.cs",
+              "RelativeToolTip": "GenericAPI\\Middleware\\AuthorizationMiddleware.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:41:06.97Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
